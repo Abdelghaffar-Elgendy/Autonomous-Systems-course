@@ -1,0 +1,2 @@
+lab_2
+-DCATKIN_DEVEL_PREFIX=/home/abdelghaffarelgendy/lab2/devel -DCMAKE_INSTALL_PREFIX=/home/abdelghaffarelgendy/lab2/install -G Unix Makefiles

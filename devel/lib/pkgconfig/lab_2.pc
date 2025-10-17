@@ -1,0 +1,8 @@
+prefix=/home/abdelghaffarelgendy/lab2/devel
+
+Name: lab_2
+Description: Description of lab_2
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
